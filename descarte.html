@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como Descartar - Guia do Lixo Eletrônico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Como Descartar Lixo Eletrônico</h1>
+        <p>Dicas, cuidados e pontos de coleta perto de você</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="componentes.html">Componentes Perigosos</a>
+        <a href="descarte.html" class="ativo">Como Descartar</a>
+        <a href="evolucao.html">Evolução do Hardware</a>
+        <a href="sobre.html">Sobre</a>
+    </nav>
+
+    <main>
+
+        <section>
+            <h2>Antes de descartar: cuidados essenciais</h2>
+
+            <h3>1. Apague seus dados</h3>
+            <p>
+                Antes de se desfazer de um computador ou celular, faça uma formatação
+                completa do disco. Se possível, use um software de "destruição segura"
+                de dados ou simplesmente remova fisicamente o HD/SSD do equipamento.
+                Fotos, senhas e documentos podem ser recuperados de um aparelho jogado
+                fora.
+            </p>
+
+            <h3>2. Separe as baterias</h3>
+            <p>
+                Sempre que possível, retire baterias e pilhas do equipamento. Elas têm
+                pontos de coleta específicos (muitos supermercados e farmácias recebem)
+                e não devem ir junto com o aparelho principal.
+            </p>
+
+            <h3>3. Não desmonte por conta própria</h3>
+            <p>
+                Quebrar telas, abrir lâmpadas ou cortar fios pode liberar substâncias
+                tóxicas como mercúrio e pó de berílio. Entregue o aparelho inteiro a um
+                ponto de coleta autorizado.
+            </p>
+
+            <h3>4. Nunca queime nem enterre</h3>
+            <p>
+                A queima libera dioxinas, furanos e metais pesados no ar. O enterro
+                contamina o solo e a água por décadas. Lixo eletrônico nunca é "lixo
+                comum".
+            </p>
+
+            <h3>5. Considere doar antes de descartar</h3>
+            <p>
+                Se o equipamento ainda funciona, doar para escolas, ONGs ou projetos de
+                inclusão digital prolonga sua vida útil. Reaproveitar sempre é melhor que
+                reciclar.
+            </p>
+        </section>
+
+        <section>
+            <h2>Pontos de Coleta</h2>
+            <p>
+                Selecione a sua cidade abaixo para ver os locais onde você pode entregar
+                o lixo eletrônico:
+            </p>
+
+            <div class="seletor-cidade">
+                <label for="cidade-select">Escolha a cidade:</label>
+                <select id="cidade-select" onchange="trocarCidade(this)">
+                    <option value="sjc" selected>São José dos Campos - SP (padrão)</option>
+                    <option value="sp">São Paulo - SP</option>
+                    <option value="rj">Rio de Janeiro - RJ</option>
+                    <option value="nacional">Programas Nacionais</option>
+                </select>
+            </div>
+
+            <!-- São José dos Campos (padrão) -->
+            <section id="sjc" class="cidade ativa">
+                <h3>São José dos Campos - SP</h3>
+                <p>
+                    A Prefeitura de São José dos Campos mantém uma rede de
+                    <strong>Ecopontos</strong> que recebem gratuitamente lixo eletrônico
+                    de pequeno porte (até 1 m³ por dia, por morador). Os Ecopontos estão
+                    espalhados em diferentes regiões da cidade.
+                </p>
+
+                <div class="ponto">
+                    <strong>Ecoponto Vila Industrial</strong><br>
+                    Região central / leste. Recebe pequenos eletrônicos, pilhas,
+                    baterias e lâmpadas.
+                </div>
+
+                <div class="ponto">
+                    <strong>Ecoponto Vista Verde</strong><br>
+                    Região leste. Atende moradores das zonas próximas, recebe
+                    eletrônicos domésticos.
+                </div>
+
+                <div class="ponto">
+                    <strong>Ecoponto Jardim Satélite</strong><br>
+                    Região sul. Um dos mais movimentados da cidade.
+                </div>
+
+                <div class="ponto">
+                    <strong>Ecoponto Bosque dos Eucaliptos</strong><br>
+                    Região sul. Atende toda a região do Jardim Aquarius e Eucaliptos.
+                </div>
+
+                <div class="destaque">
+                    <strong>Importante:</strong> os endereços e horários completos
+                    podem ser consultados no portal oficial da Prefeitura em
+                    <a href="https://www.sjc.sp.gov.br" target="_blank">www.sjc.sp.gov.br</a>
+                    (busque por "Ecopontos").
+                </div>
+
+                <h3>Outras opções na cidade</h3>
+                <ul>
+                    <li>
+                        <strong>Lojas de informática locais:</strong> muitas assistências
+                        técnicas aceitam peças antigas para reciclagem ou aproveitamento.
+                    </li>
+                    <li>
+                        <strong>Univap e ITA:</strong> ocasionalmente promovem campanhas
+                        de coleta de eletrônicos abertas à comunidade.
+                    </li>
+                    <li>
+                        <strong>Supermercados e farmácias:</strong> muitos têm caixas de
+                        coleta para pilhas, baterias e lâmpadas fluorescentes.
+                    </li>
+                </ul>
+            </section>
+
+            <!-- São Paulo -->
+            <section id="sp" class="cidade">
+                <h3>São Paulo - SP</h3>
+                <p>
+                    A capital paulista possui uma das maiores redes de coleta de lixo
+                    eletrônico do país, com pontos espalhados por todas as zonas da
+                    cidade.
+                </p>
+
+                <div class="ponto">
+                    <strong>Ecopontos da Prefeitura de São Paulo</strong><br>
+                    Mais de 100 unidades pela cidade que recebem eletrônicos pequenos
+                    gratuitamente. Endereços em
+                    <a href="https://www.prefeitura.sp.gov.br" target="_blank">prefeitura.sp.gov.br</a>.
+                </div>
+
+                <div class="ponto">
+                    <strong>Programa e-Lixo Maps</strong><br>
+                    Mapa colaborativo com centenas de pontos privados, comerciais e
+                    institucionais que recebem lixo eletrônico em SP e em outras
+                    cidades.
+                </div>
+
+                <div class="ponto">
+                    <strong>Reciclo Cooperativa</strong><br>
+                    Cooperativa de catadores especializada na coleta e desmontagem de
+                    eletroeletrônicos com geração de renda para os cooperados.
+                </div>
+
+                <div class="ponto">
+                    <strong>Descarte Certo</strong><br>
+                    Programa privado que faz coleta agendada em residências e empresas
+                    na Grande São Paulo.
+                </div>
+            </section>
+
+            <!-- Rio de Janeiro -->
+            <section id="rj" class="cidade">
+                <h3>Rio de Janeiro - RJ</h3>
+
+                <div class="ponto">
+                    <strong>Ecopontos da Comlurb</strong><br>
+                    A Companhia Municipal de Limpeza Urbana do Rio mantém pontos de
+                    entrega voluntária pela cidade. Lista atualizada em
+                    <a href="https://www.rio.rj.gov.br/web/comlurb" target="_blank">rio.rj.gov.br/web/comlurb</a>.
+                </div>
+
+                <div class="ponto">
+                    <strong>Pense Verde Eletrônicos</strong><br>
+                    Empresa de logística reversa que opera no estado do Rio recebendo
+                    eletrônicos de pessoas físicas e jurídicas.
+                </div>
+
+                <div class="ponto">
+                    <strong>Coopama e cooperativas de catadores</strong><br>
+                    Algumas cooperativas do Rio aceitam eletrônicos como parte da
+                    coleta seletiva. Verifique a cooperativa do seu bairro.
+                </div>
+            </section>
+
+            <!-- Programas Nacionais -->
+            <section id="nacional" class="cidade">
+                <h3>Programas Nacionais</h3>
+                <p>
+                    Esses programas têm pontos de coleta em diversas cidades do Brasil
+                    e podem ser a melhor opção se você não mora em uma capital.
+                </p>
+
+                <div class="ponto">
+                    <strong>Green Eletron</strong><br>
+                    Gestora de logística reversa de eletrônicos criada pela ABINEE
+                    (Associação Brasileira da Indústria Elétrica e Eletrônica). Possui
+                    mais de 2.500 pontos de coleta em todo o Brasil. Veja o ponto mais
+                    próximo em
+                    <a href="https://greeneletron.org.br" target="_blank">greeneletron.org.br</a>.
+                </div>
+
+                <div class="ponto">
+                    <strong>e-Lixo Maps</strong><br>
+                    Mapa colaborativo nacional com pontos de coleta de lixo eletrônico
+                    cadastrados por usuários.
+                </div>
+
+                <div class="ponto">
+                    <strong>Programas dos fabricantes</strong><br>
+                    Marcas como Dell, HP, Samsung, Apple, Positivo e Lenovo possuem
+                    seus próprios programas de devolução. Consulte o site do
+                    fabricante do seu equipamento.
+                </div>
+
+                <div class="ponto">
+                    <strong>Lojas e operadoras</strong><br>
+                    Redes como Magazine Luiza, Casas Bahia e operadoras de telefonia
+                    (Vivo, Claro, TIM) mantêm caixas de coleta em lojas físicas para
+                    pequenos eletrônicos e celulares.
+                </div>
+            </section>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Guia do Lixo Eletrônico &bull; Trabalho Acadêmico &bull; Grupo 1</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
